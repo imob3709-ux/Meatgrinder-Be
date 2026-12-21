@@ -1,0 +1,3 @@
+<FilesMatch "^(service-account\.json|fcm_config\.php|fcm_helper\.php|helper\.php|koneksi\.php)$">
+    Require all denied
+</FilesMatch>
